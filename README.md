@@ -12,7 +12,7 @@ I'm a software engineer in Egypt, and backends are where I'm happiest: the data 
 **Ta3allam**, an Arabic course platform I built alone with Next.js, Supabase and PostgreSQL. A course opens only after the server confirms the payment.
 [Live](https://ta3allam.vercel.app/) · [Case study](https://www.zackriver.com/projects/ta3allam)
 
-**Ding**, a social network with a wellbeing layer, built with a team as our graduation project and graded Excellent. I led the team and worked mainly on the backend. In a test with one million posts, indexing cut the feed query from 136 ms to 5.7 ms.
+**Ding**, a social network with a wellbeing layer, built with a team as our graduation project and graded Excellent. I led the team, designed the backend and built it with a teammate. In a test with one million posts, indexing cut the feed query from 136 ms to 5.7 ms.
 [Case study](https://www.zackriver.com/projects/ding)
 
 **Abjad**, a desktop studio that turns Arabic text into step-by-step calligraphy lessons. Moving work out of the animation loop cut the time to produce one frame from 256 ms to 2.2 ms in one documented benchmark.
