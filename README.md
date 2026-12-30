@@ -1,12 +1,15 @@
 # Abdallah Wageeh (Zack River)
 
-I'm a software engineer in Egypt, and backends are where I'm happiest: the data model, the rules about who may do what, and the jobs that run when nobody is looking. I also build the screens on top, mostly with React and Next.js.
+I'm a software engineer in Egypt. I build the backend of web apps: APIs, databases, sign-in, payments and real-time features, mostly with Node.js, NestJS and PostgreSQL. I also build the screens on top, with React and Next.js.
 
 [Website](https://www.zackriver.com) · [LinkedIn](https://www.linkedin.com/in/zackriver/) · [Email](mailto:zackriver.dev@gmail.com)
 
 ## Selected work
 
-**Streamflow**, a music platform for listeners, artists, moderators and admins. It sends only the part of a track you ask for, so jumping around a long file stays fast.
+**Kids Clinic**, one app that runs a single doctor's clinic or a large hospital, in Arabic and English. It predicts each patient's turn, finds beds, plans surgeries and checks prescriptions. A personal project with invented data: 243 endpoints, 69 tables and 584 automated tests.
+[Code](https://github.com/Zack-River/kids-clinic-app) · [Case study and film](https://www.zackriver.com/projects/kids-clinic)
+
+**Streamflow**, a music platform for listeners, artists, moderators and admins. It sends only the part of a track you ask for, so jumping around a long file stays fast. In a local test with 50,000 songs, I made search about four times faster.
 [Live](https://streamflow-online.vercel.app/) · [Backend code](https://github.com/Stream-Flow-App/Backend) · [Frontend code](https://github.com/Stream-Flow-App/Frontend) · [Case study](https://www.zackriver.com/projects/streamflow)
 
 **Ta3allam**, an Arabic course platform I built alone with Next.js, Supabase and PostgreSQL. A course opens only after the server confirms the payment.
@@ -25,10 +28,10 @@ Some client code is private. The case studies show how those projects work and h
 
 ## Tools I use most
 
-- **Backend:** Node.js, NestJS, Express, TypeScript
-- **Data:** PostgreSQL, MongoDB, Redis, Supabase, Prisma
+- **Backend:** Node.js, NestJS, Express, TypeScript, REST APIs
+- **Data:** PostgreSQL, MySQL, MongoDB, Redis, Supabase, Prisma
 - **Frontend:** React, Next.js, Tailwind CSS
-- **Testing and delivery:** Playwright, Docker, Git
+- **Testing and delivery:** Vitest, Playwright, Docker, GitHub Actions
 
 ## Work with me
 
