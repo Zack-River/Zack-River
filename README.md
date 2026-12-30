@@ -6,7 +6,7 @@ I'm a software engineer in Egypt. I build the backend of web apps: APIs, databas
 
 ## Selected work
 
-**Kids Clinic**, one app that runs a single doctor's clinic or a large hospital, in Arabic and English. It predicts each patient's turn, finds beds, plans surgeries and checks prescriptions. A personal project with invented data: 243 endpoints, 69 tables and 584 automated tests.
+**Kids Clinic**, one app that runs a single doctor's clinic or a large hospital, in Arabic and English. It predicts each patient's turn, finds beds, plans surgeries and checks prescriptions. A personal project with invented data: 243 endpoints, 69 tables and 586 automated tests.
 [Code](https://github.com/Zack-River/kids-clinic-app) · [Case study and film](https://www.zackriver.com/projects/kids-clinic)
 
 **Streamflow**, a music platform for listeners, artists, moderators and admins. It sends only the part of a track you ask for, so jumping around a long file stays fast. In a local test with 50,000 songs, I made search about four times faster.
